@@ -1,0 +1,32 @@
+Розмір 500 фрагментів 842
+Як безпечно зберігати паролі? 0.7023326754570007 ['password-storage', 'password-storage', 'authentication', 'password-storage', 'authentication', 'password-storage'] Позиція цільового документа: 1
+Які атрибути встановити для сесійних cookie? 0.6840957403182983 ['session-management', 'session-management', 'session-management', 'session-management', 'session-management', 'session-management'] Позиція цільового документа: 1
+Як запобігти SQL-ін’єкціям? 0.7196613550186157 ['sql-injection', 'sql-injection', 'sql-injection', 'sql-injection', 'sql-injection', 'sql-injection'] Позиція цільового документа: 1
+Як перевіряти тип завантаженого файла? 0.659912645816803 ['file-upload', 'file-upload', 'file-upload', 'input-validation', 'file-upload', 'file-upload'] Позиція цільового документа: 1
+Які події слід журналювати? 0.6412996649742126 ['logging', 'session-management', 'logging', 'logging', 'logging', 'logging'] Позиція цільового документа: 1
+Top-1: 5 /5. Top-K: 5 /5
+Розмір 3000 фрагментів 265
+Як безпечно зберігати паролі? 0.726818323135376 ['password-storage', 'authentication', 'password-storage', 'password-storage', 'password-storage', 'authentication'] Позиція цільового документа: 1
+Які атрибути встановити для сесійних cookie? 0.6968796253204346 ['session-management', 'session-management', 'session-management', 'session-management', 'session-management', 'session-management'] Позиція цільового документа: 1
+Як запобігти SQL-ін’єкціям? 0.7317368388175964 ['sql-injection', 'sql-injection', 'sql-injection', 'sql-injection', 'sql-injection', 'sql-injection'] Позиція цільового документа: 1
+Як перевіряти тип завантаженого файла? 0.6774728298187256 ['file-upload', 'file-upload', 'input-validation', 'file-upload', 'file-upload', 'file-upload'] Позиція цільового документа: 1
+Які події слід журналювати? 0.6453808546066284 ['logging', 'logging', 'logging', 'logging', 'logging', 'session-management'] Позиція цільового документа: 1
+Top-1: 5 /5. Top-K: 5 /5
+Розмір 1500 фрагментів 325
+Як безпечно зберігати паролі? 0.7209843397140503 ['password-storage', 'authentication', 'password-storage', 'password-storage', 'password-storage', 'password-storage'] Позиція цільового документа: 1
+Які атрибути встановити для сесійних cookie? 0.6968796253204346 ['session-management', 'session-management', 'session-management', 'session-management', 'session-management', 'session-management'] Позиція цільового документа: 1
+Як запобігти SQL-ін’єкціям? 0.7317368388175964 ['sql-injection', 'sql-injection', 'sql-injection', 'sql-injection', 'sql-injection', 'sql-injection'] Позиція цільового документа: 1
+Як перевіряти тип завантаженого файла? 0.6774728298187256 ['file-upload', 'file-upload', 'input-validation', 'file-upload', 'file-upload', 'file-upload'] Позиція цільового документа: 1
+Які події слід журналювати? 0.6453808546066284 ['logging', 'logging', 'logging', 'session-management', 'logging', 'logging'] Позиція цільового документа: 1
+Top-1: 5 /5. Top-K: 5 /5
+Як зварити борщ? 0.41754472255706787
+Де розташований Стокгольм? 0.32672518491744995
+Яка маса Місяця? 0.3453805446624756
+Збережений поріг: 0.5314627885818481
+[1] Потрібно використовувати сильні, повільні алгоритми хешування, такі як Argon2id, bcrypt або PBKDF2.  Необхідно додати унікальний сіль до кожного пароля, щоб запобігти використанню таблиць з попередньо обчисленими значеннями, таких як rainbow tables.  Рекомендована конфігурація Argon2id: мінімум 19 МБ пам'яті, ітерація 2 та 1 ступінь паралелізму.  Якщо Argon2id недоступний, використовуйте scrypt з мінімальним параметром CPU/пам'яті (2^17), мінімальним розміром блоку 8 (1024 байти) та параметром паралелізації 1.  Для legacy систем, що використовують bcrypt, використовуйте фактор роботи 10 або більше та ліміт пароля 72 байти.  Якщо потрібна відповідність FIPS-140, використовуйте PBKDF2 з фактором роботи 600 000 або більше та з внутрішньою функцією хешування HMAC-SHA-256. []
+{'n': 1, 'title': 'Password Storage Cheat Sheet › Introduction', 'url': 'https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#introduction'} Password Storage Cheat Sheet | Section: Introduction
+This cheat sheet advises you on the proper methods for storing passwords for authentication. When passwords are stored, they must be protected from an attacker even if the application or database is compromised. Fortunately, a majority of modern languages and frameworks provide built-in functionality to help store passwords safely.
+
+Passwords should never be stored in plain text. Instead, they must be protected using strong, slow hashing algorithms such as Argon2id, bcrypt, or PBKDF2. A unique salt must be added to each password to prevent attackers from using precomputed lookup tables like rainbow tables. Fast hashing algorithms such as SHA‑256 are not suitable for password storage because they allow attackers to perform large numbers of guesses quickly. Using slow, memory‑hard algorithms makes brute‑force attacks significantly more difficult, expensive, and time‑consuming.
+
+To sum up our recommendations:

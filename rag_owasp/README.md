@@ -59,3 +59,4 @@ ollama pull bge-m3
 ```
 
 Для консольного режиму запустіть `.\.venv\Scripts\python.exe step6_app.py`. Для повторного експерименту після індексації виконайте `.\.venv\Scripts\python.exe evaluate.py`. Перед цим збережіть копію evaluation.txt, бо скрипт перезапише журнал і може оновити поріг.
+

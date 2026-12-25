@@ -51,3 +51,4 @@ python -m venv .venv
 ```
 
 Повні відповіді містяться у [gemma3_4b.txt](gemma3_4b.txt) та [qwen2.5vl_3b.txt](qwen2.5vl_3b.txt), автоматичне порівняння — у [comparison.txt](comparison.txt).
+
